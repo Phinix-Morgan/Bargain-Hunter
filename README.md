@@ -243,23 +243,6 @@ Major libraries used include:
 
 ---
 
-## What I Learned
-
-This project helped me gain practical experience with:
-
-- Flask application architecture
-- RESTful backend development
-- Web scraping using Playwright
-- Database design with SQLAlchemy
-- Background task scheduling
-- Docker containerization
-- AI integration with Google Gemini
-- Telegram Bot API
-- Environment variable management
-- Deploying production-ready Python applications
-
----
-
 ## License
 
 This project is licensed under the MIT License.
